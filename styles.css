@@ -1,3 +1,43 @@
+/* ===== Reset ===== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  background: #000;
+  color: #fff;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  display: block;
+  max-width: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+p {
+  margin: 0;
+}
+
 /* ===== Scroll Reveal Animation ===== */
 .fade-in {
   opacity: 0;
@@ -35,7 +75,7 @@
   overflow-x: hidden;
 }
 
-/* ===== Gradient Text Mixin ===== */
+/* ===== Gradient Text ===== */
 .gradient-heading {
   background: linear-gradient(180deg, #fff 15.323%, #999 79.032%);
   -webkit-background-clip: text;
@@ -102,7 +142,7 @@
   left: 0;
   right: 0;
   height: 64px;
-  display: flex;
+  display: none;
   align-items: center;
   justify-content: space-between;
   padding: 10px 360px;
@@ -147,6 +187,12 @@
 .navbar-social img {
   width: 22px;
   height: 22px;
+}
+
+.navbar-hamburger {
+  display: none;
+  width: 24px;
+  height: 24px;
 }
 
 /* ===== Section 2: Who We Are ===== */
@@ -468,7 +514,6 @@
   background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.8) 100%);
 }
 
-/* Fire pit card */
 .product-card-wide-fire {
   position: relative;
   flex: 1;
@@ -777,27 +822,12 @@
   height: 23px;
 }
 
-.map-marker-1 {
-  left: 305px;
-  top: 181px;
-}
+.map-marker-1 { left: 305px; top: 181px; }
+.map-marker-2 { left: 93px; top: 201px; }
+.map-marker-3 { left: 136px; top: 182px; }
+.map-marker-4 { left: 163px; top: 189px; }
 
-.map-marker-2 {
-  left: 93px;
-  top: 201px;
-}
-
-.map-marker-3 {
-  left: 136px;
-  top: 182px;
-}
-
-.map-marker-4 {
-  left: 163px;
-  top: 189px;
-}
-
-/* ===== Section 9: Footer / Logo Section ===== */
+/* ===== Section 9: Footer ===== */
 .footer-section {
   position: relative;
   width: 100%;
@@ -841,14 +871,7 @@
   height: 593px;
 }
 
-/* Hamburger hidden on desktop */
-.navbar-hamburger {
-  display: none;
-  width: 24px;
-  height: 24px;
-}
-
-/* ===== CEO Modal ===== */
+/* ===== Modal ===== */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -858,6 +881,10 @@
   align-items: center;
   justify-content: center;
   animation: fadeIn 0.3s ease;
+}
+
+.modal-overlay.hidden {
+  display: none;
 }
 
 @keyframes fadeIn {
@@ -1027,18 +1054,13 @@
   text-transform: capitalize;
 }
 
-/* ============================================================
-   MOBILE RESPONSIVE — 768px breakpoint
-   ============================================================ */
+/* ===== Mobile Responsive (768px) ===== */
 @media (max-width: 768px) {
-
-  /* --- Layout reset --- */
   .about-page {
     width: 100% !important;
     zoom: 1 !important;
   }
 
-  /* --- Animations: smaller translateY for mobile --- */
   .fade-in {
     transform: translateY(24px);
   }
@@ -1055,11 +1077,8 @@
     transform: translate(-50%, -50%) translateY(0);
   }
 
-  /* ===== Section 1: Hero ===== */
-  .hero-section {
-    height: 410px;
-  }
-
+  /* Hero */
+  .hero-section { height: 410px; }
   .hero-bg {
     width: 597px;
     height: 256px;
@@ -1067,45 +1086,29 @@
     transform: translateX(-50%);
     object-fit: cover;
   }
-
   .navbar {
     padding: 6px 16px;
     height: auto;
   }
-
   .navbar-logo {
     width: 56.818px;
     height: 28px;
   }
-
   .navbar-links,
-  .navbar-social {
-    display: none;
-  }
-
-  .navbar-hamburger {
-    display: block;
-  }
-
+  .navbar-social { display: none; }
+  .navbar-hamburger { display: block; }
   .hero-title {
     font-size: 36px;
     top: 190px;
   }
 
-  /* ===== Section 2: Who We Are ===== */
+  /* Who We Are */
   .who-section {
     height: 658px;
     padding: 60px 16px;
   }
-
-  .who-content {
-    width: 100%;
-  }
-
-  .who-content h2 {
-    font-size: 24px;
-  }
-
+  .who-content { width: 100%; }
+  .who-content h2 { font-size: 24px; }
   .who-section-bg {
     left: 50%;
     transform: translateX(-50%);
@@ -1115,29 +1118,25 @@
     bottom: 63px;
   }
 
-  /* ===== Sections 3 & 4: Leadership ===== */
+  /* Leadership */
   .leadership-section {
     padding: 60px 16px;
     gap: 32px;
   }
-
   .leadership-title {
     width: 100%;
     font-size: 24px;
   }
-
   .leader-row,
   .cto-row {
     flex-direction: column;
     align-items: center;
     gap: 24px;
   }
-
   .leader-image-wrapper {
     width: 200px;
     height: 222.222px;
   }
-
   .leader-image-wrapper .leader-photo-ceo {
     width: 239.65px;
     height: 320.117px;
@@ -1145,7 +1144,6 @@
     top: -28.57px;
     left: calc(50% - 5.83px);
   }
-
   .leader-image-wrapper .leader-photo-cto {
     width: 275.219px;
     height: 366.764px;
@@ -1154,86 +1152,54 @@
     left: -30.9px;
     transform: none;
   }
-
   .leader-image-wrapper .leader-gradient {
     top: auto;
     bottom: 0;
     width: 100%;
     height: 101.458px;
   }
-
   .leader-info {
     width: 100%;
     align-items: center;
     text-align: center;
   }
-
   .leader-info-inner {
     align-items: center;
     text-align: center;
   }
-
   .leader-name {
     font-size: 20px;
     text-align: center;
   }
+  .leader-desc { text-align: center; }
+  .cto-section { padding: 0 16px 60px; }
+  .cto-row .leader-info { order: 2; }
+  .cto-row .leader-image-wrapper { order: 1; }
 
-  .leader-desc {
-    text-align: center;
-  }
-
-  .cto-section {
-    padding: 0 16px 60px;
-  }
-
-  .cto-row .leader-info {
-    order: 2;
-  }
-
-  .cto-row .leader-image-wrapper {
-    order: 1;
-  }
-
-  /* ===== Section 5: What Can We Do ===== */
+  /* What Can We Do */
   .whatwedo-section {
     padding: 60px 16px;
     gap: 32px;
   }
-
-  .whatwedo-header h2 {
-    font-size: 24px;
-  }
-
-  .whatwedo-header p {
-    width: 100%;
-  }
-
-  .product-card-full {
-    height: 300px;
-  }
-
+  .whatwedo-header h2 { font-size: 24px; }
+  .whatwedo-header p { width: 100%; }
+  .product-card-full { height: 300px; }
   .product-card-full .product-image {
     width: 826px;
     height: 310px;
     top: calc(50% - 5.44px);
   }
-
-  .product-row {
-    flex-direction: column;
-  }
-
+  .product-row { flex-direction: column; }
   .product-card-small {
     width: 100%;
     height: 300px;
   }
-
   .product-card-wide,
   .product-card-wide-fire {
     width: 100%;
     height: 300px;
     flex: none;
   }
-
   .product-card-wide .product-image-wide {
     width: 567px !important;
     height: 322px !important;
@@ -1241,7 +1207,7 @@
     top: auto;
   }
 
-  /* ===== Section 6: Our Vision ===== */
+  /* Vision */
   .vision-section {
     height: 1156px;
     flex-direction: column;
@@ -1249,7 +1215,6 @@
     gap: 32px;
     align-items: flex-start;
   }
-
   .vision-bg-wrapper {
     position: absolute;
     top: auto;
@@ -1259,7 +1224,6 @@
     width: 715px;
     height: 553px;
   }
-
   .vision-bg-image {
     width: 100%;
     height: 100%;
@@ -1268,54 +1232,30 @@
     top: 0;
     transform: none;
   }
-
-  .vision-bg-gradient {
-    display: none;
-  }
-
-  .vision-content {
-    width: 100%;
-  }
-
+  .vision-bg-gradient { display: none; }
+  .vision-content { width: 100%; }
   .vision-content h2 {
     font-size: 24px;
     white-space: normal;
   }
+  .vision-content .vision-text { width: 100%; }
 
-  .vision-content .vision-text {
-    width: 100%;
-  }
-
-  /* ===== Section 7: Why LaserCyber Innovate ===== */
+  /* Innovate */
   .innovate-section {
     padding: 60px 16px;
     gap: 32px;
   }
-
-  .innovate-header h2 {
-    font-size: 24px;
-  }
-
+  .innovate-header h2 { font-size: 24px; }
   .innovate-gallery {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 8px;
     height: auto;
   }
-
-  .innovate-gallery-row {
-    display: contents;
-  }
-
-  .gallery-item {
-    height: 200px;
-  }
-
+  .innovate-gallery-row { display: contents; }
+  .gallery-item { height: 200px; }
   .gallery-item-large,
-  .gallery-item-small {
-    flex: none;
-  }
-
+  .gallery-item-small { flex: none; }
   .gallery-item img {
     width: 100% !important;
     height: 100% !important;
@@ -1326,23 +1266,18 @@
     object-fit: cover;
   }
 
-  /* ===== Section 8: Global Reliability ===== */
+  /* Global */
   .global-section {
     height: auto;
     flex-direction: column;
     padding: 60px 16px 120px;
     gap: 64px;
   }
-
-  .global-content {
-    width: 100%;
-  }
-
+  .global-content { width: 100%; }
   .global-content h2 {
     font-size: 24px;
     text-align: center;
   }
-
   .map-wrapper {
     position: relative;
     left: 0;
@@ -1351,7 +1286,6 @@
     height: 222.579px;
     align-self: center;
   }
-
   .map-image {
     position: absolute;
     top: 50%;
@@ -1362,37 +1296,17 @@
     object-fit: cover;
     opacity: 0.6;
   }
-
   .map-marker {
     width: 13.126px;
     height: 13.126px;
   }
+  .map-marker-1 { left: 174.07px; top: 103.3px; }
+  .map-marker-2 { left: 53.08px; top: 114.71px; }
+  .map-marker-3 { left: 77.62px; top: 103.87px; }
+  .map-marker-4 { left: 93.03px; top: 107.87px; }
 
-  .map-marker-1 {
-    left: 174.07px;
-    top: 103.3px;
-  }
-
-  .map-marker-2 {
-    left: 53.08px;
-    top: 114.71px;
-  }
-
-  .map-marker-3 {
-    left: 77.62px;
-    top: 103.87px;
-  }
-
-  .map-marker-4 {
-    left: 93.03px;
-    top: 107.87px;
-  }
-
-  /* ===== Section 9: Footer ===== */
-  .footer-section {
-    height: 247px;
-  }
-
+  /* Footer */
+  .footer-section { height: 247px; }
   .footer-bg-layer {
     width: 100vw;
     height: 42.86vw;
@@ -1400,7 +1314,6 @@
     left: 50%;
     transform: translateX(-50%) scaleY(-1);
   }
-
   .footer-gradient-layer {
     height: 100%;
     top: 0;
@@ -1408,7 +1321,6 @@
     right: 0;
     bottom: 0;
   }
-
   .footer-logo-svg {
     width: 91.47vw;
     height: 45.07vw;
@@ -1416,7 +1328,7 @@
     max-height: 169px;
   }
 
-  /* ===== CEO Modal Mobile ===== */
+  /* Modal Mobile */
   .modal-card {
     width: 343px;
     height: 600px;
@@ -1424,23 +1336,19 @@
     overflow-y: auto;
     animation: slideUpMobile 0.4s cubic-bezier(0.16, 1, 0.3, 1);
   }
-
   @keyframes slideUpMobile {
     from { opacity: 0; transform: translate(-50%, -50%) translateY(20px); }
     to { opacity: 1; transform: translate(-50%, -50%) translateY(0); }
   }
-
   .modal-body {
     flex-direction: column;
     align-items: center;
     gap: 0;
   }
-
   .modal-photo-wrapper {
     width: 200px;
     height: 278px;
   }
-
   .modal-photo-ceo {
     top: -31.48px;
     left: calc(50% - 12.96px);
@@ -1448,39 +1356,26 @@
     width: 255.556px;
     height: 340.741px;
   }
-
   .modal-photo-cto {
     top: -22px;
     left: -40px;
     width: 280px;
     height: 373px;
   }
-
-  .modal-photo-gradient {
-    height: 102px;
-  }
-
+  .modal-photo-gradient { height: 102px; }
   .modal-content {
     padding-top: 0;
     gap: 24px;
     text-align: center;
   }
-
   .modal-header {
     align-items: center;
     text-align: center;
   }
-
   .modal-name {
     font-size: 22px;
     text-align: center;
   }
-
-  .modal-desc {
-    text-align: center;
-  }
-
-  .modal-details {
-    text-align: center;
-  }
+  .modal-desc { text-align: center; }
+  .modal-details { text-align: center; }
 }

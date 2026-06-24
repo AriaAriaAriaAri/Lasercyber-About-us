@@ -1,16 +1,341 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/images/logo.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Us | LaserCyber</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;800&display=swap" rel="stylesheet" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | LaserCyber</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="about-page">
+
+    <!-- Section 1: Hero -->
+    <section class="hero-section">
+      <img class="hero-bg" src="assets/images/hero-bg.png" alt="" />
+      <nav class="navbar fade-in">
+        <img class="navbar-logo" src="assets/icons/logo.svg" alt="LaserCyber" />
+        <div class="navbar-links">
+          <a>Home Page</a>
+          <a>Products</a>
+          <a>Explore</a>
+          <a>About Us</a>
+          <a>Support</a>
+        </div>
+        <div class="navbar-social">
+          <img src="assets/icons/social-icon-1.svg" alt="" />
+          <img src="assets/icons/social-icon-2.svg" alt="" />
+          <img src="assets/icons/social-icon-3.svg" alt="" />
+        </div>
+        <img class="navbar-hamburger" src="assets/icons/hamburger.svg" alt="Menu" />
+      </nav>
+      <div class="hero-title fade-in" style="transition-delay: 0.2s;">
+        <p>About</p>
+        <p>LaserCyber</p>
+      </div>
+    </section>
+
+    <!-- Section 2: Who We Are -->
+    <section class="who-section">
+      <img class="who-section-bg" src="assets/images/who-we-are-bg.png" alt="" />
+      <div class="who-content">
+        <h2 class="gradient-heading fade-in">Who We are</h2>
+        <div class="who-text gradient-body fade-in" style="transition-delay: 0.15s;">
+          <p>Founded in 2025 in Shenzhen, LaserCyber is built by tech geeks driven to "democratize technology." We break down the cost barriers of professional machinery, making high-end laser tech intuitive and accessible for desktop creators.</p>
+          <p style="margin-top: 0;">Our team from Alibaba and Han's Laser merges agile software with robust manufacturing. This proven synergy has already delivered a milestone $5 million single-campaign launch on Kickstarter, earning the deep trust of global tech enthusiasts and creators.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Our Leadership - CEO -->
+    <section class="leadership-section">
+      <h2 class="leadership-title gradient-heading fade-in">Our leadership</h2>
+      <div class="leader-row">
+        <div class="leader-image-wrapper fade-in" style="transition-delay: 0.15s;">
+          <img class="leader-photo-ceo" src="assets/images/ceo.png" alt="CEO" />
+          <div class="leader-gradient"></div>
+        </div>
+        <div class="leader-info fade-in" style="transition-delay: 0.3s;">
+          <div class="leader-info-inner">
+            <h3 class="leader-name">LEO LIU</h3>
+            <span class="leader-title-badge">Lasercyber CEO</span>
+            <p class="leader-desc">A visionary laser technology entrepreneur seamlessly blending top-tier technical acumen with proven commercial execution.</p>
+          </div>
+          <span class="leader-more leader-more-ceo">View More →</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Leadership - CTO -->
+    <section class="cto-section">
+      <div class="cto-row">
+        <div class="leader-info fade-in">
+          <div class="leader-info-inner">
+            <h3 class="leader-name">Dr. KOU</h3>
+            <span class="leader-title-badge">Lasercyber  CTO</span>
+            <p class="leader-desc">15-Year Veteran in Laser R&amp;D Management | Pioneer in Hardware, Software &amp; AI Convergence</p>
+          </div>
+          <span class="leader-more leader-more-cto">View More →</span>
+        </div>
+        <div class="leader-image-wrapper fade-in" style="transition-delay: 0.15s;">
+          <img class="leader-photo-cto" src="assets/images/cto.png" alt="CTO" />
+          <div class="leader-gradient"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: What Can We Do -->
+    <section class="whatwedo-section">
+      <div class="whatwedo-header fade-in">
+        <h2 class="gradient-heading">What can we do</h2>
+        <p class="gradient-body">LaserCyber covers all your metal needs from casual DIY to commercial business. No learning curve required—enjoy professional, workshop-grade results from your very first weld.</p>
+      </div>
+      <div class="product-grid">
+        <!-- Row 1: Full width -->
+        <div class="product-card-full fade-in" style="transition-delay: 0.1s;">
+          <img class="product-image" src="assets/images/aluminum-fireplace.png" alt="Aluminum Fireplace" />
+          <div class="product-overlay"></div>
+          <span class="product-label">Aluminum Fireplace</span>
+        </div>
+        <!-- Row 2: Small + Wide -->
+        <div class="product-row fade-in" style="transition-delay: 0.2s;">
+          <div class="product-card-small">
+            <img class="product-bg" src="assets/images/crafts-bg.png" alt="" />
+            <img class="product-item-img" src="assets/images/aluminum-crafts.png" alt="Aluminum Crafts" style="left: calc(50% - 0.5px); top: -17px; width: 429px; height: 429px; transform: translateX(-50%); object-fit: cover;" />
+            <span class="product-label">Aluminum Crafts</span>
+          </div>
+          <div class="product-card-wide">
+            <img class="product-image-wide" src="assets/images/metal-sculpture.png" alt="Metal Sculpture" style="width: 862px; height: 490px; object-fit: cover;" />
+            <div class="product-overlay-wide"></div>
+            <span class="product-label">Aluminum Fireplace</span>
+          </div>
+        </div>
+        <!-- Row 3: Wide + Small -->
+        <div class="product-row fade-in" style="transition-delay: 0.3s;">
+          <div class="product-card-wide-fire">
+            <img src="assets/images/fire-pit.png" alt="Fire Pit" style="position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 792px; height: 450px; object-fit: cover;" />
+            <div class="product-overlay-wide"></div>
+            <span class="product-label">Fire Pit</span>
+          </div>
+          <div class="product-card-small">
+            <img class="product-bg" src="assets/images/crafts-bg.png" alt="" />
+            <img class="product-item-img" src="assets/images/copper-clock.png" alt="Copper Clock" style="left: calc(50% - 1px); top: 38px; width: 310px; height: 310px; transform: translateX(-50%); object-fit: cover;" />
+            <span class="product-label">Copper Clock</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Our Vision -->
+    <section class="vision-section">
+      <div class="vision-bg-wrapper">
+        <img class="vision-bg-image" src="assets/images/vision-bg.png" alt="" />
+        <div class="vision-bg-gradient"></div>
+      </div>
+      <div class="vision-content">
+        <h2 class="gradient-heading fade-in">Our Vision</h2>
+        <div class="vision-text gradient-body fade-in" style="transition-delay: 0.15s;">
+          <p>Technology shouldn't be cold and clinical—it should ignite inspiration. At LaserCyber, we put this "superpower" directly into the hands of every creator.</p>
+          <div class="spacer"></div>
+          <p>We have engineered industrial-grade laser precision and full-stack intelligent algorithms right onto your desktop. This is not a scaled-down machine, but a complete reimagining of technology—preserving raw industrial reliability while delivering a frictionless, intuitive user experience.</p>
+          <div class="spacer"></div>
+          <p>We ensure your boundless imagination is never bottlenecked by infrastructure, empowering your wildest concepts to materialize with unprecedented efficiency. This is how we redefine what's next.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Why LaserCyber Innovate -->
+    <section class="innovate-section">
+      <div class="innovate-header">
+        <h2 class="gradient-heading fade-in">Why laserCyber innovate</h2>
+        <div class="innovate-text gradient-body fade-in" style="transition-delay: 0.15s;">
+          <p>Our positioning is clear: The Desktop Intelligent Laser Factory.</p>
+          <div class="spacer"></div>
+          <p>We believe that the true essence of innovation lies in eliminating the barriers between imagination and reality. We exist to solve the fundamental friction points that makers face: industry-grade power is often too complex, while consumer-grade tools often lack the precision for real-world impact.</p>
+          <div class="spacer"></div>
+          <p>At this stage, our innovation is driven by the commitment to overcome these legacy constraints:</p>
+          <div class="spacer"></div>
+          <ul>
+            <li><span>Empowering via Intelligence: We have integrated proprietary welding guns and AI-driven camera systems, transitioning desktop tools into truly intelligent applications that anticipate the user's intent.</span></li>
+            <li><span>Human-Centric Performance: By refining optical paths and optimizing laser structures, we have achieved a 30% boost in thermal dissipation and reduced operational noise, ensuring the tool works for you, not against you.</span></li>
+            <li><span>Engineering for Accessibility: From conquering the welding of highly reflective metals like brass to the design of compact, integrated wire-feeding systems, we are determined to make industrial-grade capabilities accessible to every creator.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="innovate-gallery">
+        <div class="innovate-gallery-row fade-in" style="transition-delay: 0.1s;">
+          <div class="gallery-item gallery-item-large">
+            <img src="assets/images/innovate-1.png" alt="" style="bottom: 0; left: 0; width: 600px; height: 450px;" />
+          </div>
+          <div class="gallery-item gallery-item-small">
+            <img src="assets/images/innovate-2.png" alt="" style="top: 0; left: 0; width: 100%; height: 100%;" />
+          </div>
+          <div class="gallery-item gallery-item-small">
+            <img src="assets/images/innovate-3.png" alt="" style="top: 0; left: -105px; width: 393px; height: 294px;" />
+          </div>
+        </div>
+        <div class="innovate-gallery-row fade-in" style="transition-delay: 0.25s;">
+          <div class="gallery-item gallery-item-small">
+            <img src="assets/images/innovate-4.png" alt="" style="top: 0; left: 0; width: 100%; height: 100%;" />
+          </div>
+          <div class="gallery-item gallery-item-small">
+            <img src="assets/images/innovate-5.png" alt="" style="top: 0; left: -100px; width: 450px; height: 337px;" />
+          </div>
+          <div class="gallery-item gallery-item-large">
+            <img src="assets/images/innovate-6.png" alt="" style="bottom: 0; right: 0; width: 676px; height: 294px;" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Global Reliability -->
+    <section class="global-section">
+      <div class="global-content fade-in">
+        <div class="global-content-inner">
+          <h2 class="gradient-heading">Global Reliability Localized Support</h2>
+          <p class="global-desc">Our service centers across North America and Europe are dedicated to providing fast, reliable, and localized support for your machinery.</p>
+          <div class="service-locations">
+            <div class="service-item">
+              <div class="service-item-header">
+                <img src="assets/icons/location-pin.svg" alt="" />
+                <span class="service-title">North America HQ &amp; Service Center</span>
+              </div>
+              <div class="service-details">
+                <p>Services: NA Headquarters, Spare Parts &amp; After-Sales Repair</p>
+                <p>Address: Suite L16 4440 Round Lake Rd W, Arden Hills, MN 55112</p>
+              </div>
+            </div>
+            <div class="service-item">
+              <div class="service-item-header">
+                <img src="assets/icons/location-pin.svg" alt="" />
+                <span class="service-title">EU Hub &amp; Central Parts Depot</span>
+              </div>
+              <div class="service-details">
+                <p>Services: Central Spare Parts &amp; Repair for EU, Southern Europe &amp; North Africa</p>
+                <p>Address: Via Alessandro Volta 48, 36057 Nogarazza, Arcugnano (VI), Italy</p>
+              </div>
+            </div>
+            <div class="service-item">
+              <div class="service-item-header">
+                <img src="assets/icons/location-pin.svg" alt="" />
+                <span class="service-title">US East Fulfillment Hub</span>
+              </div>
+              <div class="service-details">
+                <p>Services: Bulk Warehouse 2 &amp; 3 (Inventory Fulfillment)</p>
+                <p>Address: MPR_NJ_US 1001 W Middlesex Ave, Port Reading, NJ 07064</p>
+              </div>
+            </div>
+            <div class="service-item">
+              <div class="service-item-header">
+                <img src="assets/icons/location-pin.svg" alt="" />
+                <span class="service-title">US West Fulfillment Hub</span>
+              </div>
+              <div class="service-details">
+                <p>Services: Bulk Warehouse 13052 (Inventory Fulfillment)</p>
+                <p>Address: 13052 Jurupa Ave, Fontana, CA 92337</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="map-wrapper fade-in" style="transition-delay: 0.2s;">
+        <img class="map-image" src="assets/images/world-map.png" alt="World Map" />
+        <img class="map-marker map-marker-1" src="assets/icons/map-marker.svg" alt="" />
+        <img class="map-marker map-marker-2" src="assets/icons/map-marker.svg" alt="" />
+        <img class="map-marker map-marker-3" src="assets/icons/map-marker.svg" alt="" />
+        <img class="map-marker map-marker-4" src="assets/icons/map-marker.svg" alt="" />
+      </div>
+    </section>
+
+    <!-- Section 9: Footer Logo -->
+    <section class="footer-section">
+      <div class="footer-bg-layer">
+        <img src="assets/images/footer-bg.png" alt="" />
+      </div>
+      <div class="footer-gradient-layer"></div>
+      <img class="footer-logo-svg fade-in" src="assets/icons/laser-cyber-logo-v2.svg" alt="LASER CYBER" />
+    </section>
+
+  </div>
+
+  <!-- CEO Modal -->
+  <div id="ceo-modal" class="modal-overlay hidden">
+    <div class="modal-overlay-bg" style="position:absolute;inset:0;"></div>
+    <div class="modal-card">
+      <button class="modal-close">
+        <img src="assets/icons/close-icon.svg" alt="Close" />
+      </button>
+      <div class="modal-body">
+        <div class="modal-photo-wrapper">
+          <img class="modal-photo modal-photo-ceo" src="assets/images/ceo.png" alt="LEO LIU" />
+          <div class="modal-photo-gradient"></div>
+        </div>
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3 class="modal-name">LEO LIU</h3>
+            <span class="modal-badge">Lasercyber CEO</span>
+            <p class="modal-desc">A visionary laser technology entrepreneur seamlessly blending top-tier technical acumen with proven commercial execution.</p>
+          </div>
+          <div class="modal-details">
+            <div class="modal-detail-item">
+              <h4>Smart Productization Expert</h4>
+              <p>Alumnus of Shanghai Jiao Tong University (Physics/Science). Former leader at XlaserLab, where he pioneered the core software/hardware architecture for handheld laser welders, adapting complex industrial laser tech for everyday consumers.</p>
+            </div>
+            <div class="modal-detail-item">
+              <h4>Crowdfunding &amp; Marketing Powerhouse</h4>
+              <p>A proven track record of launching global tech blockbusters. He led XlaserLab to secure over $5 million on Kickstarter, transforming a B2B industrial tool into a beloved global consumer brand.</p>
+            </div>
+            <div class="modal-detail-item">
+              <h4>Internet Heritage &amp; Agile Strategy</h4>
+              <p>7 years of expertise in digital advertising and algorithms, including tenure as Senior BD Director at Yimei Group (acquired by Alibaba). He brings data-driven internet thinking to traditional manufacturing, turning standalone tools into intelligent terminals.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTO Modal -->
+  <div id="cto-modal" class="modal-overlay hidden">
+    <div class="modal-overlay-bg" style="position:absolute;inset:0;"></div>
+    <div class="modal-card">
+      <button class="modal-close">
+        <img src="assets/icons/close-icon.svg" alt="Close" />
+      </button>
+      <div class="modal-body">
+        <div class="modal-photo-wrapper">
+          <img class="modal-photo modal-photo-cto" src="assets/images/cto.png" alt="Dr. KOU" />
+          <div class="modal-photo-gradient"></div>
+        </div>
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3 class="modal-name">Dr. KOU</h3>
+            <span class="modal-badge">Lasercyber  CTO</span>
+            <p class="modal-desc">15-Year Veteran in Laser R&amp;D Management | Pioneer in Hardware, Software &amp; AI Convergence</p>
+          </div>
+          <div class="modal-details">
+            <div class="modal-detail-item">
+              <h4>Full-Stack Technical Moat</h4>
+              <p>Over 15 years of deep R&amp;D experience—encompassing 6 years in control algorithms and 11 years in hardware optics—commanding complete mastery from low-level code to full-system architecture.</p>
+            </div>
+            <div class="modal-detail-item">
+              <h4>AI &amp; Smart Control Innovator</h4>
+              <p>Former R&amp;D Leader at XlaserLab. He pioneered the integration of AI computer vision and deep learning into desktop tools, enabling autonomous material recognition and real-time seam tracking.</p>
+            </div>
+            <div class="modal-detail-item">
+              <h4>Industrial-Grade Expertise</h4>
+              <p>Former Chief Engineer of Cutting Division and R&amp;D Director at Han's Laser. He brings unparalleled expertise in optical path optimization and thermal management, solving stability hurdles for high-power systems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
