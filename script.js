@@ -28,8 +28,10 @@ document.addEventListener('DOMContentLoaded', function () {
   window.addEventListener('resize', handleResize);
 
   // ===== Scroll Reveal (IntersectionObserver) =====
-  var fadeEls = page.querySelectorAll('.fade-in');
-  if (fadeEls.length) {
+  requestAnimationFrame(function () {
+    var fadeEls = page.querySelectorAll('.fade-in');
+    if (!fadeEls.length) return;
+
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
@@ -37,12 +39,12 @@ document.addEventListener('DOMContentLoaded', function () {
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
 
     fadeEls.forEach(function (el) {
       observer.observe(el);
     });
-  }
+  });
 
   // ===== Modal Logic =====
   function openModal(modal) {
