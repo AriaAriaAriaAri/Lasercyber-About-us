@@ -1,0 +1,1486 @@
+/* ===== Scroll Reveal Animation ===== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-title.fade-in {
+  transform: translate(-50%, -50%) translateY(40px);
+}
+
+.hero-title.fade-in.visible {
+  transform: translate(-50%, -50%) translateY(0);
+}
+
+.footer-logo-svg.fade-in {
+  transform: translate(-50%, -50%) translateY(40px);
+}
+
+.footer-logo-svg.fade-in.visible {
+  transform: translate(-50%, -50%) translateY(0);
+}
+
+/* ===== Layout ===== */
+.about-page {
+  width: 100%;
+  background: #000;
+  overflow-x: hidden;
+}
+
+/* ===== Gradient Text Mixin ===== */
+.gradient-heading {
+  background: linear-gradient(180deg, #fff 15.323%, #999 79.032%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.gradient-body {
+  background: linear-gradient(180deg, #fff 0%, #999 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+}
+
+/* ===== Section 1: Hero ===== */
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 900px;
+  background: #000;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 823px;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.hero-title {
+  position: absolute;
+  top: 389px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 110px;
+  line-height: 1.1;
+  text-transform: capitalize;
+  background: linear-gradient(180deg, #fff 16.117%, #999 91.941%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  white-space: nowrap;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 360px;
+  border-radius: 12px;
+  z-index: 10;
+}
+
+.navbar-logo {
+  width: 81.168px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+  text-transform: capitalize;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.navbar-links a {
+  cursor: pointer;
+}
+
+.navbar-links a:hover {
+  opacity: 0.8;
+}
+
+.navbar-social {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar-social img {
+  width: 22px;
+  height: 22px;
+}
+
+/* ===== Section 2: Who We Are ===== */
+.who-section {
+  position: relative;
+  width: 100%;
+  height: 770px;
+  background: linear-gradient(180deg, #000 0%, #0d0d0d 68.052%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120px 360px;
+  gap: 32px;
+  overflow: hidden;
+}
+
+.who-section-bg {
+  position: absolute;
+  bottom: 0;
+  left: 168px;
+  right: 168px;
+  height: 235px;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.who-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  width: 800px;
+  text-align: center;
+}
+
+.who-content h2 {
+  width: 100%;
+  font-size: 48px;
+  line-height: 1.3;
+}
+
+.who-content .who-text {
+  width: 100%;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* ===== Section 3 & 4: Leadership ===== */
+.leadership-section {
+  background: #0d0d0d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120px 360px;
+  gap: 64px;
+}
+
+.leadership-title {
+  width: 1200px;
+  font-size: 48px;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.leader-row {
+  display: flex;
+  align-items: center;
+  gap: 72px;
+}
+
+.leader-image-wrapper {
+  width: 540px;
+  height: 600px;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.leader-image-wrapper .leader-photo-ceo {
+  position: absolute;
+  bottom: -68px;
+  left: calc(50% - 28px);
+  transform: translateX(-50%);
+  width: 552px;
+  height: 736px;
+  object-fit: cover;
+}
+
+.leader-image-wrapper .leader-photo-cto {
+  position: absolute;
+  bottom: -295px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 752px;
+  height: 1003px;
+  object-fit: cover;
+}
+
+.leader-image-wrapper .leader-gradient {
+  position: absolute;
+  left: 0;
+  top: 381px;
+  width: 540px;
+  height: 219px;
+  background: linear-gradient(180deg, rgba(13, 13, 13, 0) 0%, #0d0d0d 100%);
+}
+
+.leader-info {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.leader-info-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.leader-name {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 28px;
+  line-height: 1.5;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.leader-title-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 12px;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+  text-transform: capitalize;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.leader-desc {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+  opacity: 0.6;
+  text-transform: capitalize;
+}
+
+.leader-more {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #fff;
+  text-decoration: underline;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+/* CTO Section */
+.cto-section {
+  background: #0d0d0d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120px 360px;
+}
+
+.cto-row {
+  display: flex;
+  align-items: center;
+  gap: 72px;
+}
+
+/* ===== Section 5: What Can We Do ===== */
+.whatwedo-section {
+  background: #0d0d0d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120px 360px 240px;
+  gap: 64px;
+  width: 100%;
+}
+
+.whatwedo-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+.whatwedo-header h2 {
+  font-size: 48px;
+  line-height: 1.3;
+}
+
+.whatwedo-header p {
+  font-size: 16px;
+  line-height: 1.5;
+  width: 611px;
+}
+
+.product-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.product-card-full {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(-57.615deg, #222 6.3282%, #646464 73.307%);
+}
+
+.product-card-full .product-image {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 1200px;
+  height: 450px;
+  object-fit: cover;
+}
+
+.product-card-full .product-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 123px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+.product-label {
+  position: absolute;
+  bottom: 24px;
+  left: 32px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+  line-height: normal;
+  background: linear-gradient(270deg, #b3b3b3 0%, #fff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  white-space: nowrap;
+  text-transform: capitalize;
+}
+
+.product-row {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.product-card-small {
+  position: relative;
+  width: 400px;
+  height: 450px;
+  border-radius: 16px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.product-card-small .product-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.product-card-small .product-item-img {
+  position: absolute;
+}
+
+.product-card-wide {
+  position: relative;
+  flex: 1;
+  height: 450px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(-67.286deg, #222 6.3282%, #646464 73.307%);
+}
+
+.product-card-wide .product-image-wide {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.product-card-wide .product-overlay-wide {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 123px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.8) 100%);
+}
+
+/* Fire pit card */
+.product-card-wide-fire {
+  position: relative;
+  flex: 1;
+  height: 450px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: linear-gradient(-67.286deg, #222 6.3282%, #646464 73.307%);
+}
+
+.product-card-wide-fire .product-overlay-wide {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 123px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.6) 100%);
+}
+
+/* ===== Section 6: Our Vision ===== */
+.vision-section {
+  position: relative;
+  width: 100%;
+  height: 900px;
+  background: #0d0d0d;
+  display: flex;
+  align-items: center;
+  padding: 120px 360px;
+  gap: 60px;
+  overflow: hidden;
+}
+
+.vision-bg-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 900px;
+}
+
+.vision-bg-image {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  width: 1165px;
+  height: 900px;
+  object-fit: cover;
+}
+
+.vision-bg-gradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 65%;
+  height: 900px;
+  background: linear-gradient(270deg, rgba(13, 13, 13, 0) 0%, rgba(13, 13, 13, 0.9) 37.276%, #0d0d0d 100%);
+}
+
+.vision-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.vision-content h2 {
+  font-size: 48px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.vision-content .vision-text {
+  font-size: 16px;
+  line-height: 1.5;
+  width: 611px;
+}
+
+.vision-text p {
+  margin-bottom: 0;
+}
+
+.vision-text p + p {
+  margin-top: 0;
+}
+
+.vision-text .spacer {
+  height: 24px;
+}
+
+/* ===== Section 7: Why LaserCyber Innovate ===== */
+.innovate-section {
+  background: #0d0d0d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120px 360px;
+  gap: 32px;
+  width: 100%;
+}
+
+.innovate-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.innovate-header h2 {
+  font-size: 48px;
+  line-height: 1.3;
+  width: 100%;
+}
+
+.innovate-header .innovate-text {
+  font-size: 16px;
+  line-height: 1.5;
+  width: 100%;
+}
+
+.innovate-text p {
+  margin-bottom: 0;
+}
+
+.innovate-text .spacer {
+  height: 24px;
+}
+
+.innovate-text ul {
+  list-style: disc;
+  padding-left: 0;
+  background: none;
+  -webkit-background-clip: unset;
+  background-clip: unset;
+  -webkit-text-fill-color: unset;
+}
+
+.innovate-text ul li {
+  margin-left: 24px;
+  margin-bottom: 0;
+  line-height: 1.5;
+  color: #999;
+}
+
+.innovate-text ul li span {
+  background: linear-gradient(180deg, #fff 0%, #999 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.innovate-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  height: 600px;
+}
+
+.innovate-gallery-row {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+  min-height: 0;
+}
+
+.gallery-item {
+  background: #7f7f7f;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+.gallery-item-large {
+  flex: 600 0 0;
+}
+
+.gallery-item-small {
+  flex: 288 0 0;
+}
+
+.gallery-item img {
+  position: absolute;
+  object-fit: cover;
+}
+
+/* ===== Section 8: Global Reliability ===== */
+.global-section {
+  position: relative;
+  width: 100%;
+  height: 900px;
+  background: #0d0d0d;
+  display: flex;
+  align-items: center;
+  padding: 120px 360px;
+  gap: 60px;
+  overflow: hidden;
+}
+
+.global-content {
+  position: relative;
+  z-index: 1;
+  width: 600px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.global-content-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.global-content h2 {
+  font-size: 48px;
+  line-height: 1.3;
+  width: 100%;
+}
+
+.global-desc {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+  width: 100%;
+}
+
+.service-locations {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.service-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.service-item-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+}
+
+.service-item-header img {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.service-item-header .service-title {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+  text-transform: capitalize;
+  flex: 1;
+}
+
+.service-details {
+  padding-left: 32px;
+  opacity: 0.6;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.service-details p {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.map-wrapper {
+  position: absolute;
+  left: 50%;
+  top: 255px;
+  width: 601px;
+  height: 390px;
+}
+
+.map-image {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 601px;
+  height: 390px;
+  object-fit: cover;
+  opacity: 0.6;
+}
+
+.map-marker {
+  position: absolute;
+  width: 23px;
+  height: 23px;
+}
+
+.map-marker-1 {
+  left: 305px;
+  top: 181px;
+}
+
+.map-marker-2 {
+  left: 93px;
+  top: 201px;
+}
+
+.map-marker-3 {
+  left: 136px;
+  top: 182px;
+}
+
+.map-marker-4 {
+  left: 163px;
+  top: 189px;
+}
+
+/* ===== Section 9: Footer / Logo Section ===== */
+.footer-section {
+  position: relative;
+  width: 100%;
+  height: 900px;
+  background: #0d0d0d;
+  overflow: hidden;
+}
+
+.footer-bg-layer {
+  position: absolute;
+  bottom: -124px;
+  left: 50%;
+  transform: translateX(-50%) scaleY(-1);
+  width: 100vw;
+  min-width: 1920px;
+  height: 823px;
+}
+
+.footer-bg-layer img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.footer-gradient-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 900px;
+  background: linear-gradient(180deg, #0d0d0d 0%, rgba(13, 13, 13, 0) 100%);
+}
+
+.footer-logo-svg {
+  position: absolute;
+  top: calc(50% - 0.5px);
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 1200px;
+  height: 593px;
+}
+
+/* Hamburger hidden on desktop */
+.navbar-hamburger {
+  display: none;
+  width: 24px;
+  height: 24px;
+}
+
+/* ===== CEO Modal ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translate(-50%, -50%) translateY(20px); }
+  to { opacity: 1; transform: translate(-50%, -50%) translateY(0); }
+}
+
+.modal-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 900px;
+  height: 800px;
+  background: #000;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 24px;
+  padding: 48px;
+  overflow: hidden;
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.modal-close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: 24px;
+  height: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1;
+}
+
+.modal-close img {
+  width: 100%;
+  height: 100%;
+}
+
+.modal-body {
+  display: flex;
+  gap: 64px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.modal-photo-wrapper {
+  width: 240px;
+  height: 333.6px;
+  flex-shrink: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+.modal-photo {
+  position: absolute;
+  object-fit: cover;
+}
+
+.modal-photo-ceo {
+  top: -37.78px;
+  left: calc(50% - 15.56px);
+  transform: translateX(-50%);
+  width: 306.667px;
+  height: 408.889px;
+}
+
+.modal-photo-cto {
+  top: -26px;
+  left: -47.11px;
+  width: 334.333px;
+  height: 445.778px;
+}
+
+.modal-photo-gradient {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 122px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, #000 100%);
+}
+
+.modal-content {
+  flex: 1;
+  min-width: 0;
+  padding-top: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.modal-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-name {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  font-size: 28px;
+  line-height: 1.5;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.modal-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 12px;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+  text-transform: capitalize;
+  width: fit-content;
+}
+
+.modal-desc {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #fff;
+  opacity: 0.6;
+  text-transform: capitalize;
+}
+
+.modal-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.modal-detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.modal-detail-item h4 {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #fff;
+  text-transform: capitalize;
+}
+
+.modal-detail-item p {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.6);
+  text-transform: capitalize;
+}
+
+/* ============================================================
+   MOBILE RESPONSIVE — 768px breakpoint
+   ============================================================ */
+@media (max-width: 768px) {
+
+  /* --- Layout reset --- */
+  .about-page {
+    width: 100% !important;
+    zoom: 1 !important;
+  }
+
+  /* --- Animations: smaller translateY for mobile --- */
+  .fade-in {
+    transform: translateY(24px);
+  }
+  .hero-title.fade-in {
+    transform: translate(-50%, -50%) translateY(24px);
+  }
+  .hero-title.fade-in.visible {
+    transform: translate(-50%, -50%) translateY(0);
+  }
+  .footer-logo-svg.fade-in {
+    transform: translate(-50%, -50%) translateY(24px);
+  }
+  .footer-logo-svg.fade-in.visible {
+    transform: translate(-50%, -50%) translateY(0);
+  }
+
+  /* ===== Section 1: Hero ===== */
+  .hero-section {
+    height: 410px;
+  }
+
+  .hero-bg {
+    width: 597px;
+    height: 256px;
+    left: calc(50% - 27px);
+    transform: translateX(-50%);
+    object-fit: cover;
+  }
+
+  .navbar {
+    padding: 6px 16px;
+    height: auto;
+  }
+
+  .navbar-logo {
+    width: 56.818px;
+    height: 28px;
+  }
+
+  .navbar-links,
+  .navbar-social {
+    display: none;
+  }
+
+  .navbar-hamburger {
+    display: block;
+  }
+
+  .hero-title {
+    font-size: 36px;
+    top: 190px;
+  }
+
+  /* ===== Section 2: Who We Are ===== */
+  .who-section {
+    height: 658px;
+    padding: 60px 16px;
+  }
+
+  .who-content {
+    width: 100%;
+  }
+
+  .who-content h2 {
+    font-size: 24px;
+  }
+
+  .who-section-bg {
+    left: 50%;
+    transform: translateX(-50%);
+    right: auto;
+    width: 492px;
+    height: 73px;
+    bottom: 63px;
+  }
+
+  /* ===== Sections 3 & 4: Leadership ===== */
+  .leadership-section {
+    padding: 60px 16px;
+    gap: 32px;
+  }
+
+  .leadership-title {
+    width: 100%;
+    font-size: 24px;
+  }
+
+  .leader-row,
+  .cto-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .leader-image-wrapper {
+    width: 200px;
+    height: 222.222px;
+  }
+
+  .leader-image-wrapper .leader-photo-ceo {
+    width: 239.65px;
+    height: 320.117px;
+    bottom: auto;
+    top: -28.57px;
+    left: calc(50% - 5.83px);
+  }
+
+  .leader-image-wrapper .leader-photo-cto {
+    width: 275.219px;
+    height: 366.764px;
+    bottom: auto;
+    top: -42.7px;
+    left: -30.9px;
+    transform: none;
+  }
+
+  .leader-image-wrapper .leader-gradient {
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    height: 101.458px;
+  }
+
+  .leader-info {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .leader-info-inner {
+    align-items: center;
+    text-align: center;
+  }
+
+  .leader-name {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .leader-desc {
+    text-align: center;
+  }
+
+  .cto-section {
+    padding: 0 16px 60px;
+  }
+
+  .cto-row .leader-info {
+    order: 2;
+  }
+
+  .cto-row .leader-image-wrapper {
+    order: 1;
+  }
+
+  /* ===== Section 5: What Can We Do ===== */
+  .whatwedo-section {
+    padding: 60px 16px;
+    gap: 32px;
+  }
+
+  .whatwedo-header h2 {
+    font-size: 24px;
+  }
+
+  .whatwedo-header p {
+    width: 100%;
+  }
+
+  .product-card-full {
+    height: 300px;
+  }
+
+  .product-card-full .product-image {
+    width: 826px;
+    height: 310px;
+    top: calc(50% - 5.44px);
+  }
+
+  .product-row {
+    flex-direction: column;
+  }
+
+  .product-card-small {
+    width: 100%;
+    height: 300px;
+  }
+
+  .product-card-wide,
+  .product-card-wide-fire {
+    width: 100%;
+    height: 300px;
+    flex: none;
+  }
+
+  .product-card-wide .product-image-wide {
+    width: 567px !important;
+    height: 322px !important;
+    bottom: 0;
+    top: auto;
+  }
+
+  /* ===== Section 6: Our Vision ===== */
+  .vision-section {
+    height: 1156px;
+    flex-direction: column;
+    padding: 60px 16px;
+    gap: 32px;
+    align-items: flex-start;
+  }
+
+  .vision-bg-wrapper {
+    position: absolute;
+    top: auto;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 715px;
+    height: 553px;
+  }
+
+  .vision-bg-image {
+    width: 100%;
+    height: 100%;
+    left: 0;
+    right: auto;
+    top: 0;
+    transform: none;
+  }
+
+  .vision-bg-gradient {
+    display: none;
+  }
+
+  .vision-content {
+    width: 100%;
+  }
+
+  .vision-content h2 {
+    font-size: 24px;
+    white-space: normal;
+  }
+
+  .vision-content .vision-text {
+    width: 100%;
+  }
+
+  /* ===== Section 7: Why LaserCyber Innovate ===== */
+  .innovate-section {
+    padding: 60px 16px;
+    gap: 32px;
+  }
+
+  .innovate-header h2 {
+    font-size: 24px;
+  }
+
+  .innovate-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    height: auto;
+  }
+
+  .innovate-gallery-row {
+    display: contents;
+  }
+
+  .gallery-item {
+    height: 200px;
+  }
+
+  .gallery-item-large,
+  .gallery-item-small {
+    flex: none;
+  }
+
+  .gallery-item img {
+    width: 100% !important;
+    height: 100% !important;
+    top: 0 !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    right: 0 !important;
+    object-fit: cover;
+  }
+
+  /* ===== Section 8: Global Reliability ===== */
+  .global-section {
+    height: auto;
+    flex-direction: column;
+    padding: 60px 16px 120px;
+    gap: 64px;
+  }
+
+  .global-content {
+    width: 100%;
+  }
+
+  .global-content h2 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .map-wrapper {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: 343px;
+    height: 222.579px;
+    align-self: center;
+  }
+
+  .map-image {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 343px;
+    height: 222.579px;
+    object-fit: cover;
+    opacity: 0.6;
+  }
+
+  .map-marker {
+    width: 13.126px;
+    height: 13.126px;
+  }
+
+  .map-marker-1 {
+    left: 174.07px;
+    top: 103.3px;
+  }
+
+  .map-marker-2 {
+    left: 53.08px;
+    top: 114.71px;
+  }
+
+  .map-marker-3 {
+    left: 77.62px;
+    top: 103.87px;
+  }
+
+  .map-marker-4 {
+    left: 93.03px;
+    top: 107.87px;
+  }
+
+  /* ===== Section 9: Footer ===== */
+  .footer-section {
+    height: 247px;
+  }
+
+  .footer-bg-layer {
+    width: 100vw;
+    height: 42.86vw;
+    bottom: -6.39vw;
+    left: 50%;
+    transform: translateX(-50%) scaleY(-1);
+  }
+
+  .footer-gradient-layer {
+    height: 100%;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+  }
+
+  .footer-logo-svg {
+    width: 91.47vw;
+    height: 45.07vw;
+    max-width: 343px;
+    max-height: 169px;
+  }
+
+  /* ===== CEO Modal Mobile ===== */
+  .modal-card {
+    width: 343px;
+    height: 600px;
+    padding: 16px;
+    overflow-y: auto;
+    animation: slideUpMobile 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  @keyframes slideUpMobile {
+    from { opacity: 0; transform: translate(-50%, -50%) translateY(20px); }
+    to { opacity: 1; transform: translate(-50%, -50%) translateY(0); }
+  }
+
+  .modal-body {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+
+  .modal-photo-wrapper {
+    width: 200px;
+    height: 278px;
+  }
+
+  .modal-photo-ceo {
+    top: -31.48px;
+    left: calc(50% - 12.96px);
+    transform: translateX(-50%);
+    width: 255.556px;
+    height: 340.741px;
+  }
+
+  .modal-photo-cto {
+    top: -22px;
+    left: -40px;
+    width: 280px;
+    height: 373px;
+  }
+
+  .modal-photo-gradient {
+    height: 102px;
+  }
+
+  .modal-content {
+    padding-top: 0;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .modal-header {
+    align-items: center;
+    text-align: center;
+  }
+
+  .modal-name {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .modal-desc {
+    text-align: center;
+  }
+
+  .modal-details {
+    text-align: center;
+  }
+}
